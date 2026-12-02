@@ -1,4 +1,4 @@
-URL: https://
+URL: https://beyond-numbers.infinityfree.me/
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required
+Known limitations: No functional contact method; independent user testing not confirmed; further accessibility, performance, cross-browser and licensing checks required; missing favicon and potential animation lifecycle issues.

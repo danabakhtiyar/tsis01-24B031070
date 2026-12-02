@@ -1,2 +1,18 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Project: BEYOND NUMBERS — My Digital Universe
+
+Student: Nishanbayeva Dana
+Student ID: 24B031070
+Group: Tuesday 16:00-19
+
+GitHub Repository:
+https://github.com/danabakhtiyar/tsis01-24B031070
+
+Vibe Coding Platform: Bolt.new
+
+Vibe Coding Project:
+https://bolt.new/~/sb1-v6wv1nzs
+
+Live Website:
+https://beyond-numbers.infinityfree.me/
+
+Release Tag: v1.0
