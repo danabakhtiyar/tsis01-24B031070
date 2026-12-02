@@ -1,1 +1,31 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Display a personal introduction on the home page,high,1
+FR-02,FR,,"Present KBTU education, major and previous school",high,1
+FR-03,FR,,Display completed subjects and technical skills,high,1
+FR-04,FR,,"Present achievements, hobbies and extracurricular activities",high,1
+FR-05,FR,,Present the UR MATH educational project,high,1
+FR-06,FR,,Display future academic and professional plans,medium,1
+FR-07,FR,,"Support Kazakh, Russian and English language switching",high,2
+FR-08,FR,,Provide clear desktop and mobile navigation,high,2
+FR-09,FR,,Provide a safe and functional professional contact method,high,2
+FR-10,FR,,Display a short privacy statement in all three languages,high,2
+NFR-01,NFR,,Support mobile screens of 375px without horizontal scrolling,high,2
+NFR-02,NFR,,Provide consistent and intuitive navigation,high,1
+NFR-03,NFR,,"Support accessible text, keyboard navigation and image alternative text where applicable",high,2
+NFR-04,NFR,,Protect personal information and avoid unnecessary data collection,high,1
+NFR-05,NFR,,Use HTTPS and exclude credentials from the public repository,high,2
+NFR-06,NFR,,Target a page loading time below three seconds under defined test conditions,medium,2
+NFR-07,NFR,,Maintain a modular source structure with separate components and translations,high,1
+NFR-08,NFR,,"Support modern Chrome, Safari and Firefox browsers",medium,2
+US-01,US,FR-01,As a visitor I want to read a short introduction,high,1
+US-02,US,FR-02,As a visitor I want to explore education and technical skills,high,1
+US-03,US,FR-07,As a multilingual visitor I want to switch languages,high,2
+US-04,US,FR-08,As a mobile visitor I want a responsive layout,high,2
+US-05,US,FR-05,"As a visitor I want to explore projects, achievements and future plans",high,1
+US-06,US,FR-09,As a visitor I want a safe contact method and clear privacy information,high,2
+AC-01,AC,US-01,"Given the home page, When I open the website, Then the personal introduction is displayed",high,1
+AC-02,AC,US-02,"Given the website, When I navigate to education and skills, Then the relevant information is displayed",high,1
+AC-03,AC,US-03,"Given the website, When I select Kazakh or Russian or English, Then the essential content is displayed in the selected language",high,2
+AC-04,AC,US-04,"Given a 375px viewport, When I browse the website and use the mobile menu, Then the content remains readable without horizontal scrolling",high,2
+AC-05,AC,US-05,"Given the portfolio, When I browse the relevant sections, Then the UR MATH project and achievements and future plans are displayed",high,1
+AC-06,AC,US-06,"Given the contact and privacy sections, When I access them, Then a functional professional contact method and a privacy statement are available",high,2
