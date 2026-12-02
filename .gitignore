@@ -1,0 +1,7 @@
+
+app/.bolt/
+node_modules/
+.env*
+.DS_Store
+*.pem
+*.key
