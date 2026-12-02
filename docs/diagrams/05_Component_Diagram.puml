@@ -1,0 +1,73 @@
+@startuml
+
+title Beyond Numbers - Component Diagram
+
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam backgroundColor white
+
+actor "Website Visitor" as Visitor
+
+node "Web Browser" {
+    component "React Application\nApp.tsx" as App
+
+    package "User Interface Components" {
+        component "Navigation" as Nav
+        component "LanguageSelector" as Selector
+        component "Hero" as Hero
+        component "About" as About
+        component "Skills" as Skills
+        component "Achievement" as Achievement
+        component "Journey" as Journey
+        component "Plans" as Plans
+        component "Contact" as Contact
+        component "Footer" as Footer
+    }
+
+    package "Internationalization" {
+        component "LanguageContext.tsx" as Context
+        component "translations.ts" as Translations
+    }
+
+    package "Visual Components" {
+        component "NeuralSphere" as Neural
+        component "Starfield" as Stars
+    }
+
+    component "Tailwind CSS\nGlobal Styles" as CSS
+    database "Browser Local Storage" as Storage
+}
+
+node "InfinityFree Hosting" {
+    artifact "index.html" as HTML
+    artifact "JavaScript Bundle" as JS
+    artifact "CSS Bundle" as Bundle
+}
+
+Visitor --> App
+
+App --> Nav
+App --> Hero
+App --> About
+App --> Skills
+App --> Achievement
+App --> Journey
+App --> Plans
+App --> Contact
+App --> Footer
+App --> Context
+App --> CSS
+
+Nav --> Selector
+Selector --> Context
+Context --> Translations
+Context --> Storage
+
+Hero --> Neural
+App --> Stars
+
+App ..> HTML : Loaded from
+App ..> JS : Executed from
+CSS ..> Bundle : Loaded from
+
+@enduml
